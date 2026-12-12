@@ -4,8 +4,6 @@ Can a unit's current sensor readings show that it is likely to fail? This projec
 
 **Dashboard:** *Tableau Public link to be added*
 
-<img src="reports/figures/danger_zone_heatmap.png" width="720" alt="Failure rate by torque and tool wear">
-
 ## Highlights
 
 - **PR-AUC 0.89 on 2,000 held-out units.** Of 68 test failures the model flags 55, with 4 false alarms among 1,932 healthy units.
@@ -41,6 +39,9 @@ PR-AUC is the main metric because failures are rare. A random guess scores 0.03.
 
 - **Tool replacement:** 92% of wear-related failures (tool wear and overstrain, 141 units) happened on tools worn **190 minutes** or more, which is 75% of the longest tool life in the data. Counting from 210 minutes, the share drops to 47%. This makes about 190 minutes a replacement point worth testing.
 - **Danger zone:** units with torque above 50 Nm and a tool worn past ~175 minutes failed 41–100% of the time, compared with 0–2% at 20–50 Nm and under 200 minutes.
+
+  <img src="reports/figures/danger_zone_heatmap.png" width="720" alt="Failure rate by torque and tool wear">
+
 - **Power:** failures rise sharply below about 3.5 kW and above about 9 kW.
 - **Watch list:** the 528 High and Medium units (5% of all units) include 293 of the 339 failures (86%).
 
