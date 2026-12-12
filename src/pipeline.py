@@ -27,7 +27,7 @@ from sklearn.preprocessing import StandardScaler
 from xgboost import XGBClassifier
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from features import FEATURE_LABELS, FEATURES, ROOT, TARGET, load_dataset  # noqa: E402
+from features import FEATURE_LABELS, FEATURES, ROOT, TARGET, DataNotFoundError, load_dataset  # noqa: E402
 
 SEED = 42
 TEST_SIZE = 0.2
@@ -319,7 +319,7 @@ def build_tool_replacement(df) -> pd.DataFrame:
             "failure_rate_below_pct": round(100 * df.loc[~above, TARGET].mean(), 2) if (~above).any() else None,
         })
     out = pd.DataFrame(rows)
-    # Recommendation: the latest replacement point that still prevents >= 80% of wear failures.
+    # Suggested point: the latest wear level with >= 80% of wear failures at or beyond it.
     ok = out[out["wear_failures_avoided_pct"] >= 80]
     out["recommended"] = out["replace_at_wear_min"] == ok["replace_at_wear_min"].max()
     return out
@@ -372,7 +372,10 @@ if __name__ == "__main__":
     import matplotlib
     matplotlib.use("Agg")  # script mode only: no display needed
 
-    data = load_dataset()
+    try:
+        data = load_dataset()
+    except DataNotFoundError as e:
+        sys.exit(f"Error: {e}")
     results = train_and_evaluate(data)
     report_models(results)
 

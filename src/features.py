@@ -68,7 +68,20 @@ FEATURE_LABELS = {
 }
 
 
+KAGGLE_URL = "https://www.kaggle.com/datasets/stephanmatzka/predictive-maintenance-dataset-ai4i-2020"
+
+
+class DataNotFoundError(FileNotFoundError):
+    """The dataset CSV has not been downloaded yet."""
+
+
 def load_raw(path: Path = RAW_PATH) -> pd.DataFrame:
+    if not Path(path).is_file():
+        raise DataNotFoundError(
+            f"Dataset not found at {path}\n"
+            f"Download it from {KAGGLE_URL}\n"
+            f"and save the CSV as data/raw/ai4i2020.csv"
+        )
     return pd.read_csv(path, encoding="utf-8-sig").rename(columns=RENAME)
 
 
@@ -110,8 +123,13 @@ def load_dataset(path: Path = RAW_PATH) -> pd.DataFrame:
 
 
 if __name__ == "__main__":
+    import sys
+
     pd.set_option("display.width", 200)
-    df = load_dataset()
+    try:
+        df = load_dataset()
+    except DataNotFoundError as e:
+        sys.exit(f"Error: {e}")
     print("shape:", df.shape)
     new = ["temp_diff_k", "power_w", "strain_minNm"]
     print("\nEngineered features:")
