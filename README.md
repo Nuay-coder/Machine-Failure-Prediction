@@ -60,8 +60,8 @@ Label choices (see `src/features.py`):
 Tested on macOS (Apple Silicon) with Python 3.13.
 
 ```bash
-git clone https://github.com/Nuay-coder/Machine-Failure-Prediction-.git
-cd Machine-Failure-Prediction-
+git clone https://github.com/Nuay-coder/Machine-Failure-Prediction.git
+cd Machine-Failure-Prediction
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 python src/pipeline.py                 # trains, evaluates, writes outputs/tableau/*.csv (~15 s)
