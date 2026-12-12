@@ -1,0 +1,10 @@
+rank,feature,label,mean_abs_shap,share_pct,explanation
+1,tool_wear_min,Tool wear (min),1.5167,20.6,Older tools fail more; risk climbs sharply after ~200 min of use.
+2,rpm,Rotational speed (rpm),1.4877,20.2,Low speed means less cooling airflow; combined with a small temperature gap it overheats.
+3,power_w,Mechanical power (W),1.2464,16.9,Power = torque × speed. Too low or too high (outside ~3.5–9 kW) breaks the machine.
+4,strain_minNm,Tool wear × torque (strain),0.7986,10.8,A worn tool under high torque is overloaded and breaks (overstrain).
+5,torque_nm,Torque (Nm),0.7647,10.4,Higher torque loads the tool and drive more heavily.
+6,temp_diff_k,Process − air temperature gap (K),0.7344,10.0,A small gap between process and air temperature means heat cannot escape.
+7,air_temp_k,Air temperature (K),0.3556,4.8,Ambient temperature; matters mainly through the temperature gap.
+8,process_temp_k,Process temperature (K),0.3483,4.7,Process temperature; matters mainly through the temperature gap.
+9,product_type,Product type (L/M/H),0.1118,1.5,L-type products fail slightly more often than M and H.

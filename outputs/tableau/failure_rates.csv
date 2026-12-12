@@ -1,0 +1,77 @@
+torque_bin,torque_bin_start,wear_bin,wear_bin_start,units,failures,failure_rate,dominant_failure_type,low_sample
+0–10 Nm,0,0–25 min,0,3,3,1.0,Power,True
+0–10 Nm,0,50–75 min,50,2,2,1.0,Power,True
+0–10 Nm,0,100–125 min,100,1,1,1.0,Power,True
+0–10 Nm,0,125–150 min,125,3,3,1.0,Power,True
+0–10 Nm,0,200–225 min,200,2,2,1.0,Power,True
+10–20 Nm,10,0–25 min,0,27,3,0.1111,Power,True
+10–20 Nm,10,25–50 min,25,27,2,0.0741,Power,True
+10–20 Nm,10,50–75 min,50,14,2,0.1429,Power,True
+10–20 Nm,10,75–100 min,75,28,4,0.1429,Power,True
+10–20 Nm,10,100–125 min,100,20,3,0.15,Power,True
+10–20 Nm,10,125–150 min,125,31,3,0.0968,Power,False
+10–20 Nm,10,150–175 min,150,21,1,0.0476,Power,True
+10–20 Nm,10,175–200 min,175,28,1,0.0357,Power,True
+10–20 Nm,10,200–225 min,200,19,3,0.1579,Tool wear,True
+10–20 Nm,10,225–250 min,225,2,1,0.5,Tool wear,True
+20–30 Nm,20,0–25 min,0,159,0,0.0,No failures,False
+20–30 Nm,20,25–50 min,25,181,0,0.0,No failures,False
+20–30 Nm,20,50–75 min,50,146,0,0.0,No failures,False
+20–30 Nm,20,75–100 min,75,123,0,0.0,No failures,False
+20–30 Nm,20,100–125 min,100,161,0,0.0,No failures,False
+20–30 Nm,20,125–150 min,125,170,1,0.0059,Unknown,False
+20–30 Nm,20,150–175 min,150,152,1,0.0066,Unknown,False
+20–30 Nm,20,175–200 min,175,153,1,0.0065,Unknown,False
+20–30 Nm,20,200–225 min,200,93,3,0.0323,Tool wear,False
+20–30 Nm,20,225–250 min,225,10,3,0.3,Tool wear,True
+30–40 Nm,30,0–25 min,0,405,0,0.0,No failures,False
+30–40 Nm,30,25–50 min,25,380,0,0.0,No failures,False
+30–40 Nm,30,50–75 min,50,401,0,0.0,No failures,False
+30–40 Nm,30,75–100 min,75,384,0,0.0,No failures,False
+30–40 Nm,30,100–125 min,100,379,0,0.0,No failures,False
+30–40 Nm,30,125–150 min,125,367,0,0.0,No failures,False
+30–40 Nm,30,150–175 min,150,383,0,0.0,No failures,False
+30–40 Nm,30,175–200 min,175,398,1,0.0025,Tool wear,False
+30–40 Nm,30,200–225 min,200,239,14,0.0586,Tool wear,False
+30–40 Nm,30,225–250 min,225,28,4,0.1429,Tool wear,True
+40–50 Nm,40,0–25 min,0,441,5,0.0113,Heat dissipation,False
+40–50 Nm,40,25–50 min,25,379,6,0.0158,Heat dissipation,False
+40–50 Nm,40,50–75 min,50,402,6,0.0149,Heat dissipation,False
+40–50 Nm,40,75–100 min,75,410,4,0.0098,Heat dissipation,False
+40–50 Nm,40,100–125 min,100,396,6,0.0152,Heat dissipation,False
+40–50 Nm,40,125–150 min,125,387,4,0.0103,Heat dissipation,False
+40–50 Nm,40,150–175 min,150,383,5,0.0131,Heat dissipation,False
+40–50 Nm,40,175–200 min,175,402,3,0.0075,Heat dissipation,False
+40–50 Nm,40,200–225 min,200,257,19,0.0739,Tool wear,False
+40–50 Nm,40,225–250 min,225,29,7,0.2414,Overstrain,True
+40–50 Nm,40,250–275 min,250,1,1,1.0,Overstrain,True
+50–60 Nm,50,0–25 min,0,145,7,0.0483,Heat dissipation,False
+50–60 Nm,50,25–50 min,25,143,6,0.042,Heat dissipation,False
+50–60 Nm,50,50–75 min,50,155,8,0.0516,Heat dissipation,False
+50–60 Nm,50,75–100 min,75,151,7,0.0464,Heat dissipation,False
+50–60 Nm,50,100–125 min,100,161,6,0.0373,Heat dissipation,False
+50–60 Nm,50,125–150 min,125,151,6,0.0397,Heat dissipation,False
+50–60 Nm,50,150–175 min,150,176,12,0.0682,Heat dissipation,False
+50–60 Nm,50,175–200 min,175,151,13,0.0861,Overstrain,False
+50–60 Nm,50,200–225 min,200,92,38,0.413,Overstrain,False
+50–60 Nm,50,225–250 min,225,8,7,0.875,Overstrain,True
+50–60 Nm,50,250–275 min,250,1,1,1.0,Multiple,True
+60–70 Nm,60,0–25 min,0,29,12,0.4138,Power,True
+60–70 Nm,60,25–50 min,25,27,5,0.1852,Power,True
+60–70 Nm,60,50–75 min,50,26,7,0.2692,Power,True
+60–70 Nm,60,75–100 min,75,26,9,0.3462,Power,True
+60–70 Nm,60,100–125 min,100,30,10,0.3333,Power,False
+60–70 Nm,60,125–150 min,125,30,6,0.2,Power,False
+60–70 Nm,60,150–175 min,150,18,3,0.1667,Power,True
+60–70 Nm,60,175–200 min,175,20,16,0.8,Overstrain,True
+60–70 Nm,60,200–225 min,200,18,18,1.0,Overstrain,True
+60–70 Nm,60,225–250 min,225,1,1,1.0,Multiple,True
+70–80 Nm,70,0–25 min,0,1,1,1.0,Power,True
+70–80 Nm,70,25–50 min,25,2,2,1.0,Power,True
+70–80 Nm,70,50–75 min,50,1,0,0.0,No failures,True
+70–80 Nm,70,75–100 min,75,2,2,1.0,Power,True
+70–80 Nm,70,100–125 min,100,1,1,1.0,Power,True
+70–80 Nm,70,125–150 min,125,2,2,1.0,Power,True
+70–80 Nm,70,150–175 min,150,3,3,1.0,Power,True
+70–80 Nm,70,175–200 min,175,1,1,1.0,Multiple,True
+70–80 Nm,70,225–250 min,225,1,1,1.0,Multiple,True
