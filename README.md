@@ -4,7 +4,7 @@ Can a unit's current sensor readings show that it is likely to fail? This projec
 
 **Dashboard:** [Machine Failure Risk on Tableau Public](https://public.tableau.com/shared/2YWWT9QTX)
 
-<a href="https://public.tableau.com/shared/2YWWT9QTX"><img width="560" alt="Machine Failure Risk dashboard" src="https://github.com/user-attachments/assets/d628ae7d-ae83-496b-ba16-5eaaaac55407" /></a>
+<a href="https://public.tableau.com/shared/2YWWT9QTX"><img width="560" alt="Machine Failure Risk dashboard" src="reports/figures/dashboard.png" /></a>
 
 ## Highlights
 
