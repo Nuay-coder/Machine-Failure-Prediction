@@ -2,7 +2,7 @@
 
 Can a unit's current sensor readings show that it is likely to fail? This project trains an **XGBoost** classifier on temperature, speed, torque and tool-wear readings, explains its predictions with **SHAP**, and turns the results into a **Tableau** dashboard for people who don't work with models: which units to inspect first, and when to replace the tool.
 
-**Dashboard:** *Tableau Public link to be added*
+**Dashboard:** [Machine Failure Risk on Tableau Public](https://public.tableau.com/shared/2YWWT9QTX)
 
 ## Highlights
 
