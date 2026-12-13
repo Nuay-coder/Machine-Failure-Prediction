@@ -38,7 +38,7 @@ PR-AUC is the main metric because failures are rare. A random guess scores 0.03.
 ## What the data shows
 
 - **Tool replacement:** 92% of wear-related failures (tool wear and overstrain, 141 units) happened on tools worn **190 minutes** or more, which is 75% of the longest tool life in the data. Counting from 210 minutes, the share drops to 47%. This makes about 190 minutes a replacement point worth testing.
-- **Danger zone:** units with torque above 50 Nm and a tool worn past ~175 minutes failed 41–100% of the time, compared with 0–2% at 20–50 Nm and under 200 minutes.
+- **Danger zone:** units with torque above 50 Nm and a tool worn 200 minutes or more failed 41–100% of the time, compared with 0–2% at 20–50 Nm and under 200 minutes.
 
   <img src="reports/figures/danger_zone_heatmap.png" width="720" alt="Failure rate by torque and tool wear">
 
